@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+*.log
+.DS_Store
+server.js
+package.json
+package-lock.json
+generate_icons.py
